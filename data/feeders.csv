@@ -1,0 +1,13 @@
+﻿feeder_id,feeder_name,location,capacity_kw,usual_peak_load_percent,predicted_peak_load_percent,predicted_peak_period,connected_consumer_count,current_load_percent
+F-01,Feeder 1,Area 1,500,85,68,Next day 19:00,525,62
+F-02,Feeder 2,Area 2,500,72,72,Next day 19:00,642,51
+F-03,Feeder 3,Area 3,500,82,67,Next day 19:00,1104,72
+F-04,Feeder 4,Area 4,500,66,65,Next day 19:00,595,58
+F-05,Feeder 5,Area 5,500,72,81,Next day 19:00,1116,46
+F-06,Feeder 6,Area 6,500,82,71,Next day 19:00,1165,79
+F-07,Feeder 7,Area 7,500,78,72,Next day 19:00,959,62
+F-08,Feeder 8,Area 8,500,65,89,Next day 19:00,663,72
+F-09,Feeder 9,Area 9,500,75,73,Next day 19:00,659,58
+F-10,Feeder 10,Area 10,500,75,68,Next day 19:00,594,69
+F-11,Feeder 11,Area 11,500,68,76,Next day 19:00,852,61
+F-12,Feeder 12,Area 12,500,82,108,Next day 18:00,1850,82

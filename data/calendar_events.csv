@@ -1,0 +1,5 @@
+﻿event_id,event_name,event_date,event_type,area,demand_impact
+EVT-001,Summer Peak Season,2026-12-22,Seasonal,Andhra Pradesh,High
+EVT-002,Agricultural Pumping Period,2026-12-24,Farming Activity,Rural Areas,High
+EVT-003,Local Market Festival,2026-12-27,Local Event,Market Village,Medium
+EVT-004,Public Holiday,2027-01-01,Holiday,Andhra Pradesh,Variable

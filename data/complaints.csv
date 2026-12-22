@@ -1,0 +1,127 @@
+﻿complaint_id,consumer_id,feeder_id,transformer_id,issue_type,description,language,village,landmark,reported_time,status
+CMP-001,C-026,F-12,T-02,Power Cut,Low voltage in our area,English,Green Village,Central Market,2026-12-19 16:10,Pending
+CMP-002,C-283,F-07,T-11,Low Voltage,Current ravatledu,Romanised Telugu,Lake Village,Main Road,2026-12-22 05:10,Pending
+CMP-003,C-263,F-03,T-18,Power Cut,Power supply interrupted,English,Lake Village,Main Road,2026-12-06 00:10,Pending
+CMP-004,C-324,F-03,T-07,Power Cut,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Green Village,Central Market,2026-11-27 06:10,Pending
+CMP-005,C-111,F-10,T-25,Low Voltage,Current ravatledu,Romanised Telugu,Market Village,Central Market,2026-12-02 04:10,Pending
+CMP-006,C-042,F-12,T-02,Power Cut,కరెంట్ రావడం లేదు,Telugu,Green Village,Central Market,2026-11-30 22:10,Pending
+CMP-007,C-304,F-08,T-23,Low Voltage,కరెంట్ రావడం లేదు,Telugu,Market Village,Central Market,2026-11-28 16:10,Pending
+CMP-008,C-055,F-12,T-03,Damaged Equipment,కరెంట్ రావడం లేదు,Telugu,Green Village,Central Market,2026-11-26 18:10,Pending
+CMP-009,C-066,F-12,T-03,Damaged Equipment,Low voltage in our area,English,Green Village,Central Market,2026-12-08 08:10,Pending
+CMP-010,C-002,F-12,T-01,Power Cut,Low voltage in our area,English,Market Village,Central Market,2026-12-02 16:10,Pending
+CMP-011,C-378,F-06,T-10,Damaged Equipment,Maa area lo voltage takkuvaga undi,Romanised Telugu,Lake Village,Main Road,2026-12-04 13:10,Pending
+CMP-012,C-382,F-06,T-21,Power Cut,Low voltage in our area,English,Hill Village,Main Road,2026-11-30 17:10,Pending
+CMP-013,C-017,F-12,T-01,Damaged Equipment,కరెంట్ రావడం లేదు,Telugu,Market Village,Central Market,2026-12-03 18:10,Pending
+CMP-014,C-351,F-04,T-19,Low Voltage,Maa area lo voltage takkuvaga undi,Romanised Telugu,Green Village,Central Market,2026-12-17 03:10,Pending
+CMP-015,C-211,F-05,T-20,Meter Problem,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Hill Village,Main Road,2026-11-27 01:10,Pending
+CMP-016,C-045,F-12,T-02,Low Voltage,Maa area lo voltage takkuvaga undi,Romanised Telugu,Green Village,Central Market,2026-11-23 06:10,Pending
+CMP-017,C-266,F-08,T-23,Low Voltage,కరెంట్ రావడం లేదు,Telugu,Hill Village,Main Road,2026-12-15 08:10,Pending
+CMP-018,C-262,F-07,T-22,Damaged Equipment,Low voltage in our area,English,Hill Village,Main Road,2026-12-03 22:10,Pending
+CMP-019,C-173,F-04,T-08,Power Cut,Current ravatledu,Romanised Telugu,Lake Village,Main Road,2026-12-01 17:10,Pending
+CMP-020,C-251,F-02,T-17,Power Cut,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Hill Village,Main Road,2026-12-13 17:10,Pending
+CMP-021,C-043,F-12,T-02,Damaged Equipment,కరెంట్ రావడం లేదు,Telugu,Green Village,Central Market,2026-12-10 04:10,Pending
+CMP-022,C-292,F-05,T-20,Power Cut,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Market Village,Central Market,2026-12-12 07:10,Pending
+CMP-023,C-167,F-04,T-19,Damaged Equipment,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Lake Village,Main Road,2026-11-23 16:10,Pending
+CMP-024,C-219,F-05,T-09,Meter Problem,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Green Village,Central Market,2026-12-07 22:10,Pending
+CMP-025,C-316,F-05,T-09,Damaged Equipment,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Lake Village,Main Road,2026-12-04 11:10,Pending
+CMP-026,C-338,F-07,T-22,Power Cut,Maa area lo voltage takkuvaga undi,Romanised Telugu,Hill Village,Main Road,2026-12-18 13:10,Pending
+CMP-027,C-266,F-08,T-23,Meter Problem,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Hill Village,Main Road,2026-12-03 21:10,Pending
+CMP-028,C-386,F-05,T-09,Meter Problem,Power supply interrupted,English,Green Village,Central Market,2026-12-17 20:10,Pending
+CMP-029,C-197,F-07,T-11,Power Cut,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Green Village,Central Market,2026-12-03 02:10,Pending
+CMP-030,C-087,F-12,T-04,Power Cut,Power supply interrupted,English,Market Village,Central Market,2026-12-08 11:10,Pending
+CMP-031,C-129,F-08,T-23,Low Voltage,కరెంట్ రావడం లేదు,Telugu,Lake Village,Main Road,2026-12-04 21:10,Pending
+CMP-032,C-089,F-12,T-04,Power Cut,కరెంట్ రావడం లేదు,Telugu,Market Village,Central Market,2026-12-14 05:10,Pending
+CMP-033,C-148,F-05,T-20,Low Voltage,Low voltage in our area,English,Lake Village,Main Road,2026-12-08 07:10,Pending
+CMP-034,C-013,F-12,T-01,Low Voltage,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Market Village,Central Market,2026-12-10 10:10,Pending
+CMP-035,C-206,F-07,T-22,Damaged Equipment,Low voltage in our area,English,Green Village,Central Market,2026-12-09 06:10,Pending
+CMP-036,C-304,F-08,T-23,Damaged Equipment,Power supply interrupted,English,Market Village,Central Market,2026-12-08 15:10,Pending
+CMP-037,C-229,F-11,T-15,Meter Problem,Maa area lo voltage takkuvaga undi,Romanised Telugu,Hill Village,Main Road,2026-12-04 06:10,Pending
+CMP-038,C-359,F-11,T-15,Meter Problem,Maa area lo voltage takkuvaga undi,Romanised Telugu,Green Village,Central Market,2026-12-11 17:10,Pending
+CMP-039,C-276,F-08,T-12,Power Cut,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Hill Village,Main Road,2026-11-30 13:10,Pending
+CMP-040,C-251,F-02,T-17,Low Voltage,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Hill Village,Main Road,2026-12-18 00:10,Pending
+CMP-041,C-389,F-10,T-14,Meter Problem,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Green Village,Central Market,2026-12-08 15:10,Pending
+CMP-042,C-262,F-07,T-22,Damaged Equipment,కరెంట్ రావడం లేదు,Telugu,Hill Village,Main Road,2026-12-02 10:10,Pending
+CMP-043,C-144,F-07,T-22,Meter Problem,Low voltage in our area,English,Green Village,Central Market,2026-12-20 01:10,Pending
+CMP-044,C-112,F-08,T-12,Meter Problem,Low voltage in our area,English,Green Village,Central Market,2026-12-19 17:10,Pending
+CMP-045,C-107,F-07,T-22,Damaged Equipment,Maa area lo voltage takkuvaga undi,Romanised Telugu,Hill Village,Main Road,2026-12-06 14:10,Pending
+CMP-046,C-028,F-12,T-02,Damaged Equipment,కరెంట్ రావడం లేదు,Telugu,Green Village,Central Market,2026-12-08 18:10,Pending
+CMP-047,C-355,F-10,T-14,Damaged Equipment,Power supply interrupted,English,Lake Village,Main Road,2026-11-23 02:10,Pending
+CMP-048,C-382,F-06,T-21,Damaged Equipment,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Hill Village,Main Road,2026-12-11 04:10,Pending
+CMP-049,C-151,F-05,T-09,Damaged Equipment,Power supply interrupted,English,Lake Village,Main Road,2026-12-19 04:10,Pending
+CMP-050,C-117,F-03,T-18,Power Cut,Maa area lo voltage takkuvaga undi,Romanised Telugu,Hill Village,Main Road,2026-12-15 11:10,Pending
+CMP-051,C-174,F-08,T-23,Low Voltage,Current ravatledu,Romanised Telugu,Lake Village,Main Road,2026-11-25 04:10,Pending
+CMP-052,C-266,F-08,T-23,Low Voltage,Current ravatledu,Romanised Telugu,Hill Village,Main Road,2026-12-11 07:10,Pending
+CMP-053,C-045,F-12,T-02,Damaged Equipment,Low voltage in our area,English,Green Village,Central Market,2026-12-06 19:10,Pending
+CMP-054,C-398,F-08,T-23,Low Voltage,Power supply interrupted,English,Market Village,Central Market,2026-11-26 11:10,Pending
+CMP-055,C-374,F-02,T-06,Damaged Equipment,Current ravatledu,Romanised Telugu,Market Village,Central Market,2026-12-04 13:10,Pending
+CMP-056,C-196,F-08,T-12,Damaged Equipment,Maa area lo voltage takkuvaga undi,Romanised Telugu,Lake Village,Main Road,2026-12-15 20:10,Pending
+CMP-057,C-366,F-04,T-19,Damaged Equipment,Low voltage in our area,English,Market Village,Central Market,2026-12-01 06:10,Pending
+CMP-058,C-324,F-03,T-07,Low Voltage,Low voltage in our area,English,Green Village,Central Market,2026-11-26 15:10,Pending
+CMP-059,C-120,F-11,T-15,Damaged Equipment,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Market Village,Central Market,2026-12-03 17:10,Pending
+CMP-060,C-349,F-10,T-14,Damaged Equipment,Power supply interrupted,English,Lake Village,Main Road,2026-12-11 14:10,Pending
+CMP-061,C-160,F-03,T-18,Power Cut,Low voltage in our area,English,Green Village,Central Market,2026-11-23 08:10,Pending
+CMP-062,C-287,F-07,T-11,Low Voltage,Maa area lo voltage takkuvaga undi,Romanised Telugu,Lake Village,Main Road,2026-11-27 13:10,Pending
+CMP-063,C-241,F-08,T-12,Power Cut,Low voltage in our area,English,Market Village,Central Market,2026-11-30 08:10,Pending
+CMP-064,C-096,F-12,T-04,Power Cut,Current ravatledu,Romanised Telugu,Market Village,Central Market,2026-12-22 00:10,Pending
+CMP-065,C-112,F-08,T-12,Meter Problem,Current ravatledu,Romanised Telugu,Green Village,Central Market,2026-12-21 00:10,Pending
+CMP-066,C-319,F-04,T-08,Low Voltage,Current ravatledu,Romanised Telugu,Hill Village,Main Road,2026-12-08 05:10,Pending
+CMP-067,C-378,F-06,T-10,Low Voltage,కరెంట్ రావడం లేదు,Telugu,Lake Village,Main Road,2026-12-02 04:10,Pending
+CMP-068,C-377,F-10,T-25,Power Cut,Current ravatledu,Romanised Telugu,Market Village,Central Market,2026-12-01 19:10,Pending
+CMP-069,C-102,F-03,T-18,Low Voltage,Current ravatledu,Romanised Telugu,Lake Village,Main Road,2026-12-20 06:10,Pending
+CMP-070,C-109,F-04,T-19,Power Cut,Low voltage in our area,English,Green Village,Central Market,2026-12-03 21:10,Pending
+CMP-071,C-204,F-08,T-12,Meter Problem,Power supply interrupted,English,Green Village,Central Market,2026-12-03 22:10,Pending
+CMP-072,C-360,F-08,T-12,Power Cut,Maa area lo voltage takkuvaga undi,Romanised Telugu,Hill Village,Main Road,2026-12-01 03:10,Pending
+CMP-073,C-137,F-03,T-07,Damaged Equipment,Power supply interrupted,English,Green Village,Central Market,2026-11-25 03:10,Pending
+CMP-074,C-319,F-04,T-08,Meter Problem,Power supply interrupted,English,Hill Village,Main Road,2026-12-07 14:10,Pending
+CMP-075,C-257,F-06,T-21,Damaged Equipment,Current ravatledu,Romanised Telugu,Lake Village,Main Road,2026-11-26 02:10,Pending
+CMP-076,C-376,F-03,T-07,Damaged Equipment,Maa area lo voltage takkuvaga undi,Romanised Telugu,Hill Village,Main Road,2026-11-22 15:10,Pending
+CMP-077,C-298,F-08,T-23,Power Cut,Power supply interrupted,English,Market Village,Central Market,2026-12-18 07:10,Pending
+CMP-078,C-150,F-02,T-06,Power Cut,కరెంట్ రావడం లేదు,Telugu,Market Village,Central Market,2026-12-02 23:10,Pending
+CMP-079,C-309,F-01,T-05,Damaged Equipment,Maa area lo voltage takkuvaga undi,Romanised Telugu,Hill Village,Main Road,2026-12-19 16:10,Pending
+CMP-080,C-332,F-11,T-15,Power Cut,కరెంట్ రావడం లేదు,Telugu,Hill Village,Main Road,2026-12-06 12:10,Pending
+CMP-081,C-302,F-02,T-17,Low Voltage,Current ravatledu,Romanised Telugu,Hill Village,Main Road,2026-12-12 22:10,Pending
+CMP-082,C-327,F-05,T-20,Meter Problem,Current ravatledu,Romanised Telugu,Hill Village,Main Road,2026-12-18 10:10,Pending
+CMP-083,C-011,F-12,T-01,Low Voltage,కరెంట్ రావడం లేదు,Telugu,Market Village,Central Market,2026-12-16 20:10,Pending
+CMP-084,C-391,F-10,T-14,Damaged Equipment,Power supply interrupted,English,Hill Village,Main Road,2026-12-05 19:10,Pending
+CMP-085,C-267,F-01,T-05,Meter Problem,Power supply interrupted,English,Hill Village,Main Road,2026-12-16 07:10,Pending
+CMP-086,C-010,F-12,T-01,Low Voltage,Low voltage in our area,English,Market Village,Central Market,2026-12-14 13:10,Pending
+CMP-087,C-198,F-02,T-06,Power Cut,Maa area lo voltage takkuvaga undi,Romanised Telugu,Green Village,Central Market,2026-11-25 04:10,Pending
+CMP-088,C-117,F-03,T-18,Meter Problem,Low voltage in our area,English,Hill Village,Main Road,2026-12-16 13:10,Pending
+CMP-089,C-134,F-04,T-19,Power Cut,Low voltage in our area,English,Market Village,Central Market,2026-12-10 21:10,Pending
+CMP-090,C-387,F-10,T-25,Power Cut,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Lake Village,Main Road,2026-12-03 15:10,Pending
+CMP-091,C-209,F-09,T-24,Power Cut,Maa area lo voltage takkuvaga undi,Romanised Telugu,Hill Village,Main Road,2026-12-13 00:10,Pending
+CMP-092,C-111,F-10,T-25,Low Voltage,Maa area lo voltage takkuvaga undi,Romanised Telugu,Market Village,Central Market,2026-11-28 12:10,Pending
+CMP-093,C-145,F-10,T-14,Meter Problem,కరెంట్ రావడం లేదు,Telugu,Green Village,Central Market,2026-12-02 05:10,Pending
+CMP-094,C-224,F-02,T-17,Low Voltage,Low voltage in our area,English,Hill Village,Main Road,2026-11-25 15:10,Pending
+CMP-095,C-386,F-05,T-09,Damaged Equipment,కరెంట్ రావడం లేదు,Telugu,Green Village,Central Market,2026-11-23 03:10,Pending
+CMP-096,C-037,F-12,T-02,Meter Problem,Low voltage in our area,English,Green Village,Central Market,2026-11-25 13:10,Pending
+CMP-097,C-349,F-10,T-14,Low Voltage,కరెంట్ రావడం లేదు,Telugu,Lake Village,Main Road,2026-11-27 08:10,Pending
+CMP-098,C-245,F-05,T-20,Meter Problem,Low voltage in our area,English,Market Village,Central Market,2026-12-09 00:10,Pending
+CMP-099,C-106,F-08,T-12,Damaged Equipment,కరెంట్ రావడం లేదు,Telugu,Green Village,Central Market,2026-11-29 09:10,Pending
+CMP-100,C-228,F-05,T-20,Power Cut,Power supply interrupted,English,Market Village,Central Market,2026-12-16 10:10,Pending
+CMP-101,C-076,F-12,T-04,Low Voltage,Low voltage in our area,English,Market Village,Central Market,2026-12-22 13:10,Pending
+CMP-102,C-077,F-12,T-04,Low Voltage,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Market Village,Central Market,2026-12-22 13:10,Pending
+CMP-103,C-078,F-12,T-04,Low Voltage,Maa area lo voltage takkuvaga undi,Romanised Telugu,Market Village,Central Market,2026-12-22 13:10,Pending
+CMP-104,C-079,F-12,T-04,Low Voltage,Power supply interrupted,English,Market Village,Central Market,2026-12-22 13:10,Pending
+CMP-105,C-080,F-12,T-04,Low Voltage,కరెంట్ రావడం లేదు,Telugu,Market Village,Central Market,2026-12-22 13:10,Pending
+CMP-106,C-081,F-12,T-04,Low Voltage,Current ravatledu,Romanised Telugu,Market Village,Central Market,2026-12-22 13:10,Pending
+CMP-107,C-082,F-12,T-04,Low Voltage,Low voltage in our area,English,Market Village,Central Market,2026-12-22 13:10,Pending
+CMP-108,C-083,F-12,T-04,Low Voltage,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Market Village,Central Market,2026-12-22 13:10,Pending
+CMP-109,C-084,F-12,T-04,Low Voltage,Maa area lo voltage takkuvaga undi,Romanised Telugu,Market Village,Central Market,2026-12-22 13:10,Pending
+CMP-110,C-085,F-12,T-04,Low Voltage,Power supply interrupted,English,Market Village,Central Market,2026-12-22 13:10,Pending
+CMP-111,C-086,F-12,T-04,Low Voltage,కరెంట్ రావడం లేదు,Telugu,Market Village,Central Market,2026-12-22 13:10,Pending
+CMP-112,C-087,F-12,T-04,Low Voltage,Current ravatledu,Romanised Telugu,Market Village,Central Market,2026-12-22 13:10,Pending
+CMP-113,C-088,F-12,T-04,Low Voltage,Low voltage in our area,English,Market Village,Central Market,2026-12-22 13:10,Pending
+CMP-114,C-039,F-12,T-02,Low Voltage,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Green Village,Central Market,2026-12-22 13:10,Pending
+CMP-115,C-040,F-12,T-02,Low Voltage,Maa area lo voltage takkuvaga undi,Romanised Telugu,Green Village,Central Market,2026-12-22 13:10,Pending
+CMP-116,C-041,F-12,T-02,Low Voltage,Power supply interrupted,English,Green Village,Central Market,2026-12-22 13:10,Pending
+CMP-117,C-042,F-12,T-02,Low Voltage,కరెంట్ రావడం లేదు,Telugu,Green Village,Central Market,2026-12-22 13:10,Pending
+CMP-118,C-043,F-12,T-02,Low Voltage,Current ravatledu,Romanised Telugu,Green Village,Central Market,2026-12-22 13:10,Pending
+CMP-119,C-044,F-12,T-02,Low Voltage,Low voltage in our area,English,Green Village,Central Market,2026-12-22 13:10,Pending
+CMP-120,C-045,F-12,T-02,Low Voltage,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Green Village,Central Market,2026-12-22 13:10,Pending
+CMP-121,C-046,F-12,T-02,Low Voltage,Maa area lo voltage takkuvaga undi,Romanised Telugu,Green Village,Central Market,2026-12-22 13:10,Pending
+CMP-122,C-047,F-12,T-02,Low Voltage,Power supply interrupted,English,Green Village,Central Market,2026-12-22 13:10,Pending
+CMP-123,C-048,F-12,T-02,Low Voltage,కరెంట్ రావడం లేదు,Telugu,Green Village,Central Market,2026-12-22 13:10,Pending
+CMP-124,C-049,F-12,T-02,Low Voltage,Current ravatledu,Romanised Telugu,Green Village,Central Market,2026-12-22 13:10,Pending
+CMP-125,C-050,F-12,T-02,Low Voltage,Low voltage in our area,English,Green Village,Central Market,2026-12-22 13:10,Pending
+CMP-126,C-026,F-12,T-02,Low Voltage,మా ప్రాంతంలో వోల్టేజ్ తక్కువగా ఉంది,Telugu,Green Village,Central Market,2026-12-22 13:10,Pending

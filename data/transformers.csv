@@ -1,0 +1,26 @@
+﻿transformer_id,feeder_id,location,capacity_kva,current_load_percent,asset_age_years,recent_fault_count,high_load_alert_count,risk_level
+T-01,F-12,Transformer Area 1,250,42,16,2,0,LOW
+T-02,F-12,Transformer Area 2,250,64,4,2,1,LOW
+T-03,F-12,Transformer Area 3,250,80,13,2,0,LOW
+T-04,F-12,Transformer Area 4,250,95,4,3,4,HIGH
+T-05,F-01,Transformer Area 5,250,42,9,1,0,LOW
+T-06,F-02,Transformer Area 6,250,54,5,1,1,LOW
+T-07,F-03,Transformer Area 7,250,69,13,0,1,LOW
+T-08,F-04,Transformer Area 8,250,62,8,2,1,LOW
+T-09,F-05,Transformer Area 9,250,84,4,2,0,LOW
+T-10,F-06,Transformer Area 10,250,74,9,0,1,LOW
+T-11,F-07,Transformer Area 11,250,64,10,2,0,LOW
+T-12,F-08,Transformer Area 12,250,83,12,0,0,LOW
+T-13,F-09,Transformer Area 13,250,42,12,1,1,LOW
+T-14,F-10,Transformer Area 14,250,44,8,2,1,LOW
+T-15,F-11,Transformer Area 15,250,53,17,1,1,LOW
+T-16,F-01,Transformer Area 16,250,49,10,0,0,LOW
+T-17,F-02,Transformer Area 17,250,75,10,2,1,LOW
+T-18,F-03,Transformer Area 18,250,77,14,1,0,LOW
+T-19,F-04,Transformer Area 19,250,48,18,1,0,LOW
+T-20,F-05,Transformer Area 20,250,43,5,0,0,LOW
+T-21,F-06,Transformer Area 21,250,83,15,2,0,LOW
+T-22,F-07,Transformer Area 22,250,64,14,2,1,LOW
+T-23,F-08,Transformer Area 23,250,73,10,2,0,LOW
+T-24,F-09,Transformer Area 24,250,83,5,2,1,LOW
+T-25,F-10,Transformer Area 25,250,81,12,0,1,LOW
